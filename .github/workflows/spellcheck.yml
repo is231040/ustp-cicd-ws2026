@@ -1,0 +1,25 @@
+name: Spellcheck
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  spellcheck:
+    name: spellcheck
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check Markdown spelling
+        uses: streetsidesoftware/cspell-action@v9.2.0
+        with:
+          files: "**/*.md"
+          incremental_files_only: false
+          strict: true
+          config: cspell.json
