@@ -1,31 +1,91 @@
-# Vector Blocks
+# USTP CI/CD Tetris
 
-A polished, browser-playable Tetris game built with TypeScript. Stack pieces, clear lines, and see how long you can keep the board alive.
+[![Build](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/build.yml/badge.svg?branch=main&event=push)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/build.yml)
+[![Publish](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/publish.yml/badge.svg)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/publish.yml)
+[![Release](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/release.yml/badge.svg)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/release.yml)
+[![Spellcheck](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/spellcheck.yml/badge.svg)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/spellcheck.yml)
 
-## Run locally
+A browser-based Tetris game built with TypeScript and Vite.
 
-```sh
-npm install
+This repository was created for the USTP CI/CD practical assignment.
+
+## Play online
+
+[Play Tetris on GitHub Pages](https://is231040.github.io/ustp-cicd-ws2026/)
+
+## Prerequisites
+
+- Git
+- Node.js 22
+- npm
+
+## Installation
+
+Clone the repository and install the dependencies:
+
+```bash
+git clone https://github.com/is231040/ustp-cicd-ws2026.git
+cd ustp-cicd-ws2026
+npm ci
+```
+
+## Local development
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Vite prints a local URL where you can play. To create and preview a production build:
+Open the local address displayed in the terminal.
 
-```sh
+## Build
+
+Create a production build:
+
+```bash
 npm run build
+```
+
+The production files are generated in the `dist` directory.
+
+Preview the production build:
+
+```bash
 npm run preview
 ```
 
-## How to play
+## Testing
 
-| Action | Keys |
+Run the unit tests:
+
+```bash
+npm test
+```
+
+The project includes nine AI-generated unit tests created using ChatGPT.
+
+Test results are written to `test-results.xml`.
+
+GitHub Actions runs the tests on both Windows and Ubuntu.
+
+## CI/CD workflows
+
+| Workflow | Description |
 | --- | --- |
-| Move | ← / → (or A / D) |
-| Soft drop | ↓ (or S) |
-| Rotate | ↑ / X (or W) |
-| Hard drop | Space |
-| Hold piece | C (or Shift) |
-| Pause / resume | P (or Escape) |
-| Restart after game over | Enter |
+| Build | Builds and tests the application. |
+| Publish | Deploys the application to GitHub Pages. |
+| Release | Creates a release when a version tag is pushed. |
+| Spellcheck | Checks Markdown files for spelling errors. |
 
-On small screens, use the touch controls below the board. The game includes a seven-piece randomizer, a ghost piece, a hold slot, a five-piece preview, level progression, and a locally saved high score.
+## Dependency management
+
+Dependabot checks npm dependencies weekly and groups available version updates into a single pull request.
+
+## Repository protection
+
+Changes to the main branch require a pull request and successful required status checks.
+
+Only squash merging is allowed. Force pushes and branch deletion are blocked.
+
+Workflow files are protected by a CODEOWNERS configuration.
