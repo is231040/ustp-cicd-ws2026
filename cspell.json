@@ -1,0 +1,29 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "vscode",
+    "USTP",
+    "CICD",
+    "Tetris",
+    "TypeScript",
+    "Vite",
+    "GitHub",
+    "Dependabot",
+    "CODEOWNERS",
+    "JUnit",
+    "npm",
+    "is231040",
+    "spellcheck",
+    "tsconfig",
+    "ChatGPT",
+    "codeowners",
+    "cspell"
+  ],
+  "ignorePaths": [
+    "node_modules/**",
+    "dist/**",
+    ".git/**",
+    "coverage/**"
+  ]
+}
