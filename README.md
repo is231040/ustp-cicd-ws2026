@@ -4,6 +4,7 @@
 [![Publish](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/publish.yml/badge.svg)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/publish.yml)
 [![Release](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/release.yml/badge.svg)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/release.yml)
 [![Spellcheck](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/spellcheck.yml/badge.svg)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/spellcheck.yml)
+[![Daily Tetris Remix](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/daily-tetris-remix.lock.yml/badge.svg)](https://github.com/is231040/ustp-cicd-ws2026/actions/workflows/daily-tetris-remix.lock.yml)
 
 A browser-based Tetris game built with TypeScript and Vite.
 
